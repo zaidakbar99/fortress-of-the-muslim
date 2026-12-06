@@ -1,0 +1,579 @@
+{
+ "source": "Hisnul Muslim — ch. 27, Words of remembrance for morning and evening",
+ "skipped": [
+  {
+   "book": 81,
+   "why": "Marked da'if by al-Albani"
+  },
+  {
+   "book": 82,
+   "why": "Marked da'if by al-Albani"
+  },
+  {
+   "book": 84,
+   "why": "Da'if munkar"
+  },
+  {
+   "book": 90,
+   "why": "Marked da'if by al-Albani"
+  }
+ ],
+ "adhkar": [
+  {
+   "id": "kursi",
+   "book": 76,
+   "when": "both",
+   "title": "Ayat al-Kursi",
+   "quran": true,
+   "pre": "اَعُوْذُ بِاللّٰهِ مِنَ الشَّیْطَانِ الرَّجِیْمِ",
+   "ar": "اَللّٰهُ لَاۤ اِلٰهَ اِلَّا هُوَ ۚ اَلْحَیُّ الْقَیُّوْمُ ۚ۬ لَا تَاْخُذُهٗ سِنَةٌ وَّلَا نَوْمٌ ؕ لَهٗ مَا فِی السَّمٰوٰتِ وَمَا فِی الْاَرْضِ ؕ مَنْ ذَا الَّذِیْ یَشْفَعُ عِنْدَهٗۤ اِلَّا بِاِذْنِهٖ ؕ یَعْلَمُ مَا بَیْنَ اَیْدِیْهِمْ وَمَا خَلْفَهُمْ ۚ وَلَا یُحِیْطُوْنَ بِشَیْءٍ مِّنْ عِلْمِهٖۤ اِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِیُّهُ السَّمٰوٰتِ وَالْاَرْضَ ۚ وَلَا یَـُٔوْدُهٗ حِفْظُهُمَا ۚ وَهُوَ الْعَلِیُّ الْعَظِیْمُ ۟",
+   "en": "Allah — there is no god but Him, the Ever-Living, the Sustainer of all. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and on the earth. Who can intercede with Him except by His permission? He knows what is before them and what is behind them, and they grasp nothing of His knowledge except what He wills. His Kursi extends over the heavens and the earth, and guarding them does not tire Him. He is the Most High, the Supreme.",
+   "virtue": "Whoever recites it in the morning is protected from the jinn until the evening, and whoever recites it in the evening is protected until the morning.",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "Al-Baqarah 2:255",
+     "url": "https://quran.com/2/255"
+    },
+    {
+     "label": "Al-Hakim 1/562"
+    },
+    {
+     "label": "Sahih at-Targhib 1/273"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "quls",
+   "book": 77,
+   "when": "both",
+   "count": 3,
+   "title": "The three Quls",
+   "quran": true,
+   "rounds": true,
+   "sections": [
+    {
+     "title": "Surah al-Ikhlas",
+     "pre": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ",
+     "ar": "قُلْ هُوَ اللّٰهُ اَحَدٌ ۟ۚ اَللّٰهُ الصَّمَدُ ۟ۚ لَمْ یَلِدْ ۙ۬ وَلَمْ یُوْلَدْ ۟ۙ وَلَمْ یَكُنْ لَّهٗ كُفُوًا اَحَدٌ ۟۠",
+     "en": "Say: He is Allah, the One. Allah, the Self-Sufficient, whom everything depends on. He has no child, nor was He born, and there is none like Him."
+    },
+    {
+     "title": "Surah al-Falaq",
+     "pre": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ",
+     "ar": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِ ۟ۙ مِنْ شَرِّ مَا خَلَقَ ۟ۙ وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَ ۟ۙ وَمِنْ شَرِّ النَّفّٰثٰتِ فِی الْعُقَدِ ۟ۙ وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ۟۠",
+     "en": "Say: I seek refuge in the Lord of daybreak, from the evil of what He has created, from the evil of the darkness when it settles, from the evil of those who blow on knots, and from the evil of the envier when he envies."
+    },
+    {
+     "title": "Surah an-Nas",
+     "pre": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ",
+     "ar": "قُلْ اَعُوْذُ بِرَبِّ النَّاسِ ۟ۙ مَلِكِ النَّاسِ ۟ۙ اِلٰهِ النَّاسِ ۟ۙ مِنْ شَرِّ الْوَسْوَاسِ ۙ۬ الْخَنَّاسِ ۟ الَّذِیْ یُوَسْوِسُ فِیْ صُدُوْرِ النَّاسِ ۟ۙ مِنَ الْجِنَّةِ وَالنَّاسِ ۟۠",
+     "en": "Say: I seek refuge in the Lord of mankind, the King of mankind, the God of mankind, from the evil of the sneaking whisperer, who whispers into the hearts of mankind — from among the jinn and mankind."
+    }
+   ],
+   "note": "Read all three in order = 1 round",
+   "virtue": "Whoever recites these three times in the morning and in the evening, they will be enough for him against everything.",
+   "grade": "Hasan (al-Albani)",
+   "refs": [
+    {
+     "label": "Surah 112",
+     "url": "https://quran.com/112"
+    },
+    {
+     "label": "Surah 113",
+     "url": "https://quran.com/113"
+    },
+    {
+     "label": "Surah 114",
+     "url": "https://quran.com/114"
+    },
+    {
+     "label": "Abu Dawud 5082",
+     "url": "https://sunnah.com/abudawud:5082"
+    },
+    {
+     "label": "At-Tirmidhi 3575",
+     "url": "https://sunnah.com/tirmidhi:3575"
+    },
+    {
+     "label": "Sahih at-Tirmidhi 3/182"
+    }
+   ]
+  },
+  {
+   "id": "asbahna-mulk",
+   "book": 78,
+   "when": "both",
+   "title": "The dominion belongs to Allah",
+   "ar": "اَصْبَحْنَا وَاَصْبَحَ الْمُلْكُ لِلّٰهِ وَالْحَمْدُ لِلّٰهِ، لَا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهٗ لَا شَرِیْكَ لَهٗ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰی كُلِّ شَیْءٍ قَدِیْرٌ، رَبِّ اَسْأَلُكَ خَیْرَ مَا فِیْ هٰذَا الْیَوْمِ وَخَیْرَ مَا بَعْدَهٗ، وَاَعُوْذُ بِكَ مِنْ شَرِّ مَا فِیْ هٰذَا الْیَوْمِ وَشَرِّ مَا بَعْدَهٗ، رَبِّ اَعُوْذُ بِكَ مِنَ الْكَسَلِ، وَسُوْءِ الْكِبَرِ، رَبِّ اَعُوْذُ بِكَ مِنْ عَذَابٍ فِی النَّارِ وَعَذَابٍ فِی الْقَبْرِ",
+   "ar_e": "اَمْسَیْنَا وَاَمْسَی الْمُلْكُ لِلّٰهِ وَالْحَمْدُ لِلّٰهِ، لَا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهٗ لَا شَرِیْكَ لَهٗ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰی كُلِّ شَیْءٍ قَدِیْرٌ، رَبِّ اَسْأَلُكَ خَیْرَ مَا فِیْ هٰذِهِ اللَّیْلَةِ وَخَیْرَ مَا بَعْدَهَا، وَاَعُوْذُ بِكَ مِنْ شَرِّ مَا فِیْ هٰذِهِ اللَّیْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ اَعُوْذُ بِكَ مِنَ الْكَسَلِ، وَسُوْءِ الْكِبَرِ، رَبِّ اَعُوْذُ بِكَ مِنْ عَذَابٍ فِی النَّارِ وَعَذَابٍ فِی الْقَبْرِ",
+   "en": "We have reached the morning, and the whole dominion belongs to Allah. All praise is for Allah. There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this day and the good of what comes after it, and I seek refuge in You from the evil of this day and the evil of what comes after it. My Lord, I seek refuge in You from laziness and the misery of old age. My Lord, I seek refuge in You from punishment in the Fire and punishment in the grave.",
+   "en_e": "We have reached the evening, and the whole dominion belongs to Allah. All praise is for Allah. There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this night and the good of what comes after it, and I seek refuge in You from the evil of this night and the evil of what comes after it. My Lord, I seek refuge in You from laziness and the misery of old age. My Lord, I seek refuge in You from punishment in the Fire and punishment in the grave.",
+   "virtue": "The Prophet ﷺ said this every morning and every evening.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Muslim 2723",
+     "url": "https://sunnah.com/muslim:2723b"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "bika-asbahna",
+   "book": 79,
+   "when": "both",
+   "title": "By You we live and die",
+   "hl_idx": [
+    2,
+    4,
+    10
+   ],
+   "ar": "اَللّٰهُمَّ بِكَ اَصْبَحْنَا، وَبِكَ اَمْسَیْنَا، وَبِكَ نَحْیَا، وَبِكَ نَمُوْتُ وَاِلَیْكَ النُّشُوْرُ",
+   "ar_e": "اَللّٰهُمَّ بِكَ اَمْسَیْنَا، وَبِكَ اَصْبَحْنَا، وَبِكَ نَحْیَا، وَبِكَ نَمُوْتُ وَاِلَیْكَ الْمَصِیْرُ",
+   "en": "O Allah, by You we reach the morning and by You we reach the evening, by You we live and by You we die, and to You is the rising.",
+   "en_e": "O Allah, by You we reach the evening and by You we reach the morning, by You we live and by You we die, and to You is the final return.",
+   "virtue": "The Prophet ﷺ taught his Companions to say this in the morning and in the evening.",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "At-Tirmidhi 3391",
+     "url": "https://sunnah.com/tirmidhi:3391"
+    },
+    {
+     "label": "Abu Dawud 5068",
+     "url": "https://sunnah.com/abudawud:5068"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "sayyid-istighfar",
+   "book": 80,
+   "when": "both",
+   "title": "Sayyid al-Istighfar",
+   "star": true,
+   "ar": "اَللّٰهُمَّ اَنْتَ رَبِّیْ لَا اِلٰهَ اِلَّا اَنْتَ، خَلَقْتَنِیْ وَاَنَا عَبْدُكَ، وَاَنَا عَلٰی عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، اَعُوْذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، اَبُوْءُ لَكَ بِنِعْمَتِكَ عَلَیَّ، وَاَبُوْءُ بِذَنْبِیْ فَاغْفِرْ لِیْ فَاِنَّهٗ لَا یَغْفِرُ الذُّنُوْبَ اِلَّا اَنْتَ",
+   "en": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant. I hold to Your covenant and Your promise as much as I am able. I seek refuge in You from the evil of what I have done. I admit Your blessings upon me, and I admit my sin, so forgive me — for no one forgives sins except You.",
+   "virtue": "The best way of seeking forgiveness. Whoever says it with certainty during the day and dies before evening is of the people of Paradise, and whoever says it at night and dies before morning is of the people of Paradise.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Al-Bukhari 6306",
+     "url": "https://sunnah.com/bukhari:6306"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "afini",
+   "book": 83,
+   "when": "both",
+   "count": 3,
+   "title": "Well-being in body, hearing and sight",
+   "ar": "اَللّٰهُمَّ عَافِنِیْ فِیْ بَدَنِیْ، اَللّٰهُمَّ عَافِنِیْ فِیْ سَمْعِیْ، اَللّٰهُمَّ عَافِنِیْ فِیْ بَصَرِیْ، لَا اِلٰهَ اِلَّا اَنْتَ. اَللّٰهُمَّ اِنِّیْ اَعُوْذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَاَعُوْذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا اِلٰهَ اِلَّا اَنْتَ",
+   "en": "O Allah, grant me well-being in my body. O Allah, grant me well-being in my hearing. O Allah, grant me well-being in my sight. There is no god but You. O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. There is no god but You.",
+   "virtue": "Abu Bakrah said these three times every morning and every evening, because he heard the Prophet ﷺ supplicate with them and loved to follow his Sunnah.",
+   "grade": "Hasan (Ibn Baz)",
+   "refs": [
+    {
+     "label": "Abu Dawud 5090",
+     "url": "https://sunnah.com/abudawud:5090"
+    },
+    {
+     "label": "Ahmad 5/42"
+    },
+    {
+     "label": "An-Nasa'i, 'Amal al-Yawm wal-Laylah 22"
+    },
+    {
+     "label": "Ibn as-Sunni 69"
+    },
+    {
+     "label": "Al-Adab al-Mufrad"
+    }
+   ]
+  },
+  {
+   "id": "uthni-alayka",
+   "book": null,
+   "when": "both",
+   "count": 3,
+   "title": "Praising You, I bear witness",
+   "note": "Added by hand",
+   "ar": "اَصْبَحْتُ اُثْنِیْ عَلَیْكَ حَمْدًا وَاَشْهَدُ اَنْ لَا اِلٰهَ اِلَّا اللّٰهُ",
+   "ar_e": "اَمْسَیْتُ اُثْنِیْ عَلَیْكَ حَمْدًا وَاَشْهَدُ اَنْ لَا اِلٰهَ اِلَّا اللّٰهُ",
+   "en": "I have reached the morning praising You, and I bear witness that there is no god but Allah.",
+   "en_e": "I have reached the evening praising You, and I bear witness that there is no god but Allah.",
+   "virtue": "Reported from the Prophet ﷺ, said three times in the morning and three times in the evening.",
+   "grade": "Hasan (Shaykh Muqbil)",
+   "refs": [
+    {
+     "label": "An-Nasa'i, 'Amal al-Yawm wal-Laylah"
+    },
+    {
+     "label": "Al-Sahih al-Musnad (Shaykh Muqbil)"
+    }
+   ]
+  },
+  {
+   "id": "afw-afiyah",
+   "book": 85,
+   "when": "both",
+   "title": "Pardon and well-being",
+   "ar": "اَللّٰهُمَّ اِنِّیْ اَسْأَلُكَ الْعَفْوَ وَالْعَافِیَةَ فِی الدُّنْیَا وَالْاٰخِرَةِ، اَللّٰهُمَّ اِنِّیْ اَسْأَلُكَ الْعَفْوَ وَالْعَافِیَةَ فِیْ دِیْنِیْ وَدُنْیَایَ وَاَهْلِیْ، وَمَالِیْ، اَللّٰهُمَّ اسْتُرْ عَوْرَاتِیْ، وَآمِنْ رَوْعَاتِیْ، اَللّٰهُمَّ احْفَظْنِیْ مِنْ بَیْنِ یَدَیَّ، وَمِنْ خَلْفِیْ، وَعَنْ یَمِیْنِیْ، وَعَنْ شِمَالِیْ، وَمِنْ فَوْقِیْ، وَاَعُوْذُ بِعَظَمَتِكَ اَنْ اُغْتَالَ مِنْ تَحْتِیْ",
+   "en": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion and my worldly life, my family and my wealth. O Allah, cover my faults and calm my fears. O Allah, guard me from in front of me and from behind me, from my right and from my left, and from above me, and I seek refuge in Your greatness from being taken by surprise from beneath me.",
+   "virtue": "The Prophet ﷺ never left these words, morning or evening.",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "Abu Dawud 5074",
+     "url": "https://sunnah.com/abudawud:5074"
+    },
+    {
+     "label": "Ibn Majah 3871",
+     "url": "https://sunnah.com/ibnmajah:3871"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "alim-ghayb",
+   "book": 86,
+   "when": "both",
+   "title": "Knower of the unseen",
+   "ar": "اَللّٰهُمَّ عَالِمَ الْغَیْبِ وَالشَّهَادَةِ فَاطِرَ السَّمٰوَاتِ وَالْاَرْضِ، رَبَّ كُلِّ شَیْءٍ وَمَلِیْكَهٗ، اَشْهَدُ اَنْ لَا اِلٰهَ اِلَّا اَنْتَ، اَعُوْذُ بِكَ مِنْ شَرِّ نَفْسِیْ، وَمِنْ شَرِّ الشَّیْطَانِ وَشِرْكِهٖ، وَاَنْ اَقْتَرِفَ عَلٰی نَفْسِیْ سُوْءًا، اَوْ اَجُرَّهٗ اِلٰی مُسْلِمٍ",
+   "en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Owner of everything: I bear witness that there is no god but You. I seek refuge in You from the evil of my own self, from the evil of Shaytan and his call to shirk, and from bringing harm upon myself or causing it to a Muslim.",
+   "virtue": "Abu Bakr asked for words to say in the morning and evening, and the Prophet ﷺ taught him this — to say in the morning, in the evening, and when going to bed.",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "Abu Dawud 5067",
+     "url": "https://sunnah.com/abudawud:5067"
+    },
+    {
+     "label": "At-Tirmidhi 3392",
+     "url": "https://sunnah.com/tirmidhi:3392"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "bismillah-la-yadurr",
+   "book": 87,
+   "when": "both",
+   "count": 3,
+   "title": "Nothing can harm with His name",
+   "star": true,
+   "ar": "بِسْمِ اللّٰهِ الَّذِیْ لَا یَضُرُّ مَعَ اسْمِهٖ شَیْءٌ فِی الْاَرْضِ وَلَا فِی السَّمَاءِ وَهُوَ السَّمِیْعُ الْعَلِیْمُ",
+   "en": "In the name of Allah, with whose name nothing on the earth or in the heavens can cause harm, and He is the All-Hearing, the All-Knowing.",
+   "virtue": "Whoever says it three times in the morning will not be struck by a sudden calamity until the evening, and whoever says it three times in the evening will not be struck by one until the morning.",
+   "grade": "Hasan (Ibn Baz)",
+   "refs": [
+    {
+     "label": "Abu Dawud 5088",
+     "url": "https://sunnah.com/abudawud:5088"
+    },
+    {
+     "label": "At-Tirmidhi 3388",
+     "url": "https://sunnah.com/tirmidhi:3388"
+    },
+    {
+     "label": "Ibn Majah 3869",
+     "url": "https://sunnah.com/ibnmajah:3869"
+    }
+   ]
+  },
+  {
+   "id": "radeetu",
+   "book": 88,
+   "when": "morning",
+   "title": "Pleased with Allah as my Lord",
+   "ar": "رَضِیْتُ بِاللّٰهِ رَبًّا، وَبِالْاِسْلَامِ دِیْنًا، وَبِمُحَمَّدٍ ﷺ نَبِیًّا",
+   "en": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad ﷺ as my Prophet.",
+   "virtue": "Whoever says it in the morning, the Prophet ﷺ promised: \"I guarantee that I will take him by the hand and lead him into Paradise.\"",
+   "note": "Once only — the three-times version is not authentic",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "At-Tabarani, al-Kabir"
+    },
+    {
+     "label": "Sahih at-Targhib (al-Albani)"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "ya-hayyu",
+   "book": 89,
+   "when": "both",
+   "title": "O Ever-Living, O Sustainer",
+   "ar": "یَا حَیُّ یَا قَیُّوْمُ بِرَحْمَتِكَ اَسْتَغِیْثُ اَصْلِحْ لِیْ شَأْنِیْ كُلَّهٗ وَلَا تَكِلْنِیْ اِلٰی نَفْسِیْ طَرْفَةَ عَیْنٍ",
+   "en": "O Ever-Living, O Sustainer of all, by Your mercy I call for help: set right all of my affairs, and do not leave me to myself even for the blink of an eye.",
+   "virtue": "The Prophet ﷺ told his daughter Fatimah to say this every morning and every evening.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Al-Hakim 1/545"
+    },
+    {
+     "label": "Sahih at-Targhib 1/273"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "fitrah",
+   "book": 91,
+   "when": "both",
+   "title": "Upon the fitrah of Islam",
+   "ar": "اَصْبَحْنَا عَلٰی فِطْرَةِ الْاِسْلَامِ وَعَلٰی كَلِمَةِ الْاِخْلَاصِ، وَعَلٰی دِیْنِ نَبِیِّنَا مُحَمَّدٍ ﷺ، وَعَلٰی مِلَّةِ اَبِیْنَا اِبْرَاهِیْمَ، حَنِیْفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِیْنَ",
+   "ar_e": "اَمْسَیْنَا عَلٰی فِطْرَةِ الْاِسْلَامِ وَعَلٰی كَلِمَةِ الْاِخْلَاصِ، وَعَلٰی دِیْنِ نَبِیِّنَا مُحَمَّدٍ ﷺ، وَعَلٰی مِلَّةِ اَبِیْنَا اِبْرَاهِیْمَ، حَنِیْفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِیْنَ",
+   "en": "We have reached the morning upon the natural way of Islam, upon the word of sincere faith, upon the religion of our Prophet Muhammad ﷺ, and upon the way of our father Ibrahim, who was upright and devoted to Allah, and was not one of those who associate partners with Him.",
+   "en_e": "We have reached the evening upon the natural way of Islam, upon the word of sincere faith, upon the religion of our Prophet Muhammad ﷺ, and upon the way of our father Ibrahim, who was upright and devoted to Allah, and was not one of those who associate partners with Him.",
+   "virtue": "The Prophet ﷺ would say this when he reached the morning and the evening.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Ahmad 3/406-7, 5/123"
+    },
+    {
+     "label": "An-Nasa'i, 'Amal al-Yawm wal-Laylah 34"
+    },
+    {
+     "label": "At-Tirmidhi 4/209"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "subhanallah-100",
+   "book": 92,
+   "when": "both",
+   "count": 100,
+   "title": "SubhanAllahi wa bihamdihi",
+   "star": true,
+   "ar": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهٖ",
+   "en": "Glory be to Allah, and all praise is His.",
+   "virtue": "Whoever says it a hundred times in the morning and in the evening — no one will come on the Day of Resurrection with anything better, except someone who said the same or more.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Muslim 2692",
+     "url": "https://sunnah.com/muslim:2692"
+    }
+   ]
+  },
+  {
+   "id": "tahlil",
+   "book": 93,
+   "when": "both",
+   "count": 10,
+   "counts": [
+    1,
+    10,
+    100
+   ],
+   "title": "La ilaha illallah wahdahu",
+   "star": true,
+   "ar": "لَا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهٗ لَا شَرِیْكَ لَهٗ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلٰی كُلِّ شَیْءٍ قَدِیْرٌ",
+   "en": "There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.",
+   "virtues": [
+    [
+     "Saying it once",
+     "In the morning: the reward of freeing a slave from the children of Isma'il, ten good deeds written, ten sins wiped away, raised ten levels, and protected from Shaytan until the evening — and the same for saying it in the evening."
+    ],
+    [
+     "Saying it 10 times",
+     "In the morning: ten good deeds written, ten sins forgiven, the reward of freeing ten slaves, and protection from Shaytan — and the same for saying it ten times in the evening."
+    ],
+    [
+     "Saying it 100 times",
+     "In a day: the reward of freeing ten slaves, a hundred good deeds written, a hundred sins wiped away, and protection from Shaytan that day until evening. No one brings anything better except someone who did more."
+    ]
+   ],
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Abu Dawud 5077",
+     "url": "https://sunnah.com/abudawud:5077"
+    },
+    {
+     "label": "Ibn Majah 2/331"
+    },
+    {
+     "label": "Ahmad 4/60"
+    },
+    {
+     "label": "An-Nasa'i, 'Amal al-Yawm wal-Laylah 24"
+    },
+    {
+     "label": "Sahih at-Targhib 1/272"
+    },
+    {
+     "label": "Ahmad 8/704"
+    },
+    {
+     "label": "Al-Bukhari 6403",
+     "url": "https://sunnah.com/bukhari:6403"
+    },
+    {
+     "label": "Muslim 2691",
+     "url": "https://sunnah.com/muslim:2691"
+    }
+   ]
+  },
+  {
+   "id": "adada-khalqihi",
+   "book": 95,
+   "when": "morning",
+   "count": 3,
+   "title": "As many as His creation",
+   "ar": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهٖ: عَدَدَ خَلْقِهٖ، وَرِضَا نَفْسِهٖ، وَزِنَةَ عَرْشِهٖ وَمِدَادَ كَلِمَاتِهٖ",
+   "en": "Glory be to Allah and all praise is His — as many times as the number of His creation, as much as pleases Him, as much as the weight of His Throne, and as much as the ink of His words.",
+   "virtue": "The Prophet ﷺ told Juwayriyah that these words, said three times, outweigh everything she had said in dhikr from Fajr until mid-morning.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Muslim 2726",
+     "url": "https://sunnah.com/muslim:2726"
+    }
+   ]
+  },
+  {
+   "id": "ilman-nafian",
+   "book": 96,
+   "when": "morning",
+   "title": "Beneficial knowledge",
+   "note": "After Fajr",
+   "ar": "اَللّٰهُمَّ اِنِّیْ اَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَیِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+   "en": "O Allah, I ask You for knowledge that benefits, provision that is good and pure, and deeds that are accepted.",
+   "virtue": "The Prophet ﷺ said this after giving the salam at the end of Fajr prayer.",
+   "grade": "Hasan",
+   "refs": [
+    {
+     "label": "Ibn Majah 925",
+     "url": "https://sunnah.com/ibnmajah:925"
+    },
+    {
+     "label": "Ibn as-Sunni 54"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "istighfar-100",
+   "book": 97,
+   "when": "day",
+   "count": 100,
+   "title": "Seeking forgiveness",
+   "ar": "اَسْتَغْفِرُ اللّٰهَ وَاَتُوْبُ اِلَیْهِ",
+   "en": "I ask Allah for forgiveness and I turn to Him in repentance.",
+   "virtue": "The Prophet ﷺ sought Allah's forgiveness and repented to Him more than seventy times — and in another narration a hundred times — every day.",
+   "grade": "Sahih",
+   "refs": [
+    {
+     "label": "Al-Bukhari 6307",
+     "url": "https://sunnah.com/bukhari:6307"
+    },
+    {
+     "label": "Muslim 2702",
+     "url": "https://sunnah.com/muslim:2702"
+    }
+   ]
+  },
+  {
+   "id": "kalimat-tammat",
+   "book": 98,
+   "when": "evening",
+   "count": 3,
+   "title": "The perfect words of Allah",
+   "star": true,
+   "ar": "اَعُوْذُ بِكَلِمَاتِ اللّٰهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+   "en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+   "virtue": "Whoever says it three times in the evening, no poisonous sting will harm him that night.",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "At-Tirmidhi 3604",
+     "url": "https://sunnah.com/tirmidhi:3604b"
+    },
+    {
+     "label": "Muslim 2709",
+     "url": "https://sunnah.com/muslim:2709a"
+    },
+    {
+     "label": "Ahmad 2/290"
+    },
+    {
+     "label": "An-Nasa'i, 'Amal al-Yawm wal-Laylah 590"
+    }
+   ]
+  },
+  {
+   "id": "salawat",
+   "book": 99,
+   "when": "both",
+   "count": 10,
+   "title": "Blessings on the Prophet ﷺ",
+   "star": true,
+   "ar": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰی نَبِیِّنَا مُحَمَّدٍ",
+   "en": "O Allah, send Your blessings and peace upon our Prophet Muhammad.",
+   "virtue": "Whoever sends blessings on me ten times in the morning and ten times in the evening will receive my intercession on the Day of Resurrection.",
+   "grade": "Jayyid",
+   "refs": [
+    {
+     "label": "At-Tabarani"
+    },
+    {
+     "label": "Majma' az-Zawa'id 10/120"
+    },
+    {
+     "label": "Sahih at-Targhib 1/273"
+    }
+   ]
+  },
+  {
+   "id": "ajirni-nar",
+   "book": null,
+   "when": "both",
+   "count": 7,
+   "title": "Refuge from the Fire",
+   "note": "Added by hand",
+   "ar": "اَللّٰهُمَّ اَجِرْنِیْ مِنَ النَّارِ",
+   "en": "O Allah, save me from the Fire.",
+   "virtue": "Whoever seeks refuge with Allah from the Fire seven times, the Fire says: \"O my Lord, Your servant has sought refuge from me, so protect him.\"",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "Abu Ya'la"
+    },
+    {
+     "label": "Sahih al-Jami' (al-Albani)"
+    }
+   ]
+  },
+  {
+   "id": "asaluka-jannah",
+   "book": null,
+   "when": "both",
+   "count": 7,
+   "title": "Asking for Paradise",
+   "note": "Added by hand",
+   "ar": "اَللّٰهُمَّ اِنِّیْ اَسْأَلُكَ الْجَنَّةَ",
+   "en": "O Allah, I ask You for Paradise.",
+   "virtue": "Whoever asks Allah for Paradise seven times, Paradise says: \"O my Lord, Your servant has asked for me, so let him enter.\"",
+   "grade": "Sahih (al-Albani)",
+   "refs": [
+    {
+     "label": "Abu Ya'la"
+    },
+    {
+     "label": "Sahih al-Jami' (al-Albani)"
+    }
+   ]
+  }
+ ]
+}
